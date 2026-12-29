@@ -243,6 +243,13 @@ export default function Component() {
           ))}
         </div>
       </section>
+
+      <footer className="border-t pt-6 text-sm text-gray-500">
+        A design mockup by{' '}
+        <a href="https://kavirkaycee.com" className="underline hover:text-gray-900">
+          Kavir Kaycee
+        </a>
+      </footer>
     </div>
   )
 }
